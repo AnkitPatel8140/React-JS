@@ -1,8 +1,11 @@
-
+import Chai from './Chai.jsx'
 function App() {
 
   return (
-    <div>Hello World!</div>
+    <>
+      <Chai></Chai>
+      <div>Hello World!</div>
+    </>
   )
 }
 
