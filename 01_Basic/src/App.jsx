@@ -1,11 +1,17 @@
-import Chai from './Chai.jsx'
+
+
+import Chai from "./chai"
+
+
 function App() {
+  const username = "chai aur code"
 
   return (
     <>
-      <Chai></Chai>
-      <div>Hello World!</div>
-    </>
+    <Chai/>
+    <h1>chai aur react {username}</h1>
+    <p>test para</p>
+   </>
   )
 }
 
